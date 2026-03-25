@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div id="container">
+        <div>
+            <% let selectedCountry = 'India' %>
+            <label for="country">Country</label> &nbsp;&nbsp;
+            <select name="country" id="country" onclick="getCountries()">
+                
+            </select>
+            <p hidden>
+                Selected Country : 
+                <span id="selectedCountry"></span>
+            </p>
+        </div>
+        <br> <br>
+        <div>    
+            <label for="state">State</label> &nbsp;&nbsp;
+            <select name="state" id="state" onclick="getStates()">
+                
+                
+            </select>
+        </div>
+        <p hidden>
+            <span>Selected State : </span>
+            <span id="selectedState"></span>
+        </p>
+        <br> <br>
+        <div>
+            <label for="city">City</label> &nbsp;&nbsp;
+            <select name="city" id="city" onclick="getCities()">
+                
+            </select>
+        </div>
+        <p hidden>
+            <span>Selected City : </span>
+            <span id="selectedCity"></span>
+        </p>
+    </div>
+</body>
+<script src="/script.js"></script>
+</html>
